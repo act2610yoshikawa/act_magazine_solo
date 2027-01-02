@@ -31,4 +31,6 @@
     --space-xl: 32px;
     --space-2xl: 48px;
 
+body{
+    font-family: "Noto Sans JP", sans-serif;
 }
