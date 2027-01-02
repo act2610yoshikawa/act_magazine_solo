@@ -6,4 +6,12 @@
   --fs-lg: 24px;
   --fs-xl: 28px;
   --fs-2xl: 34px;
+
+  :root {
+  /* 行間 */
+  --lh-tight: 1.35;   /* 34px用 */
+  --lh-normal: 1.5;   /* 20・24・28px用 */
+  --lh-relaxed: 1.7;  /* 13px用 */
+  --lh-loose: 1.75;   /* 16px用 */
+}
 }
