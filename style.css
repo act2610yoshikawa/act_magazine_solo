@@ -30,7 +30,13 @@
     --space-lg: 24px;
     --space-xl: 32px;
     --space-2xl: 48px;
+}
 
 body{
     font-family: "Noto Sans JP", sans-serif;
+    background-color: var(--color-paper);
+    font-size: var(--fs-sm);
+    line-height: var(--lh-loose);
+    color: var(--color-ink);
 }
+
