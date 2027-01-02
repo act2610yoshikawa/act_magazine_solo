@@ -1,0 +1,9 @@
+:root{
+  /* フォントサイズ（スマホ） */
+  --fs-xs: 13px;
+  --fs-sm: 16px;
+  --fs-md: 20px;
+  --fs-lg: 24px;
+  --fs-xl: 28px;
+  --fs-2xl: 34px;
+}
