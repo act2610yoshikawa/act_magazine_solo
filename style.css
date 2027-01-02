@@ -30,6 +30,8 @@
     --space-lg: 24px;
     --space-xl: 32px;
     --space-2xl: 48px;
+
+    --width-primary: 1120px; /* 最大幅 */
 }
 
 body{
