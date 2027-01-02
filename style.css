@@ -1,17 +1,23 @@
 :root{
-  /* フォントサイズ（スマホ） */
-  --fs-xs: 13px;
-  --fs-sm: 16px;
-  --fs-md: 20px;
-  --fs-lg: 24px;
-  --fs-xl: 28px;
-  --fs-2xl: 34px;
+    /* フォントサイズ（スマホ） */
+    --fs-xs: 13px;
+    --fs-sm: 16px;
+    --fs-md: 20px;
+    --fs-lg: 24px;
+    --fs-xl: 28px;
+    --fs-2xl: 34px;
 
-  :root {
-  /* 行間 */
-  --lh-tight: 1.35;   /* 34px用 */
-  --lh-normal: 1.5;   /* 20・24・28px用 */
-  --lh-relaxed: 1.7;  /* 13px用 */
-  --lh-loose: 1.75;   /* 16px用 */
-}
+    /* 行間 */
+    --lh-tight: 1.35;   /* 34px用 */
+    --lh-normal: 1.5;   /* 20・24・28px用 */
+    --lh-relaxed: 1.7;  /* 13px用 */
+    --lh-loose: 1.75;   /* 16px用 */
+
+    /* 色 */
+    --color-ink: #2c3632;      /* 基本の文字 */
+    --color-muted: #646b65;    /* 控えめな文字 */
+    --color-accent: #7d3541;   /* アクセント */
+    --color-paper: #f7f3ed;    /* ページ全体の背景 */
+    --color-surface: #fff;     /* カードなどの面 */
+    --color-pale: #eadfd8;     /* 淡い色 */
 }
