@@ -20,4 +20,15 @@
     --color-paper: #f7f3ed;    /* ページ全体の背景 */
     --color-surface: #fff;     /* カードなどの面 */
     --color-pale: #eadfd8;     /* 淡い色 */
+
+    /* 余白 */
+    --side-padding: 16px;
+    --space-2xs: 8px;
+    --space-xs: 12px;
+    --space-sm: 16px;
+    --space-md: 20px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+
 }
